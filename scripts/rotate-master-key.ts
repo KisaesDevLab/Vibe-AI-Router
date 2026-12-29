@@ -14,6 +14,7 @@ import { eq } from 'drizzle-orm';
 import { createDb } from '../src/db/client.js';
 import { providerCredentials } from '../db/schema.js';
 import { rewrapCredential, type Keyring } from '../src/vault/crypto.js';
+import { errorText } from '../src/lib/db-error.js';
 
 const out = (m: string): void => void process.stdout.write(m + '\n');
 
@@ -76,6 +77,6 @@ async function main(): Promise<void> {
 }
 
 main().catch((e: unknown) => {
-  process.stderr.write(String(e instanceof Error ? e.message : e) + '\n');
+  process.stderr.write(errorText(e, String(e)) + '\n');
   process.exit(1);
 });

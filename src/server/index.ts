@@ -18,6 +18,7 @@ import { RateLimiter } from '../resilience/limiter.js';
 import { Metrics } from '../ops/metrics.js';
 import { ResponseCache } from '../ops/cache.js';
 import { buildApp, servesGateway } from './app.js';
+import { errorText } from '../lib/db-error.js';
 
 async function main(): Promise<void> {
   const env = loadEnv();
@@ -202,6 +203,6 @@ async function main(): Promise<void> {
 main().catch((err: unknown) => {
   // Logger may not exist yet (env validation failure) — write plainly and exit non-zero.
   // eslint-disable-next-line no-console
-  console.error(err instanceof Error ? err.message : err);
+  console.error(errorText(err, String(err)));
   process.exit(1);
 });

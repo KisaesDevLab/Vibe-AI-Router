@@ -3,6 +3,8 @@
  * Adapters map provider-specific failures into these codes at the edge; core logic and
  * clients only ever see this vocabulary.
  */
+import { errorText } from '../lib/db-error.js';
+
 export const ERROR_CODES = [
   'invalid_request', // malformed body/headers (taxonomy extension, Q-008)
   'auth_error',
@@ -89,5 +91,5 @@ export function errorBody(err: RouterError): {
 
 export function toRouterError(err: unknown): RouterError {
   if (err instanceof RouterError) return err;
-  return new RouterError('unknown', err instanceof Error ? err.message : 'internal error');
+  return new RouterError('unknown', errorText(err, 'internal error'));
 }

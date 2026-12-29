@@ -18,6 +18,7 @@ import type { ExecuteContext } from '../../gateway/adapter-types.js';
 import { RouterError, type ErrorCode } from '../../gateway/errors.js';
 import { ProviderHttpError } from '../http.js';
 import { providerModelName } from '../openai-compat/translate.js';
+import { errorText } from '../../lib/db-error.js';
 
 export const ANTHROPIC_VERSION = '2023-06-01';
 
@@ -470,5 +471,5 @@ export function mapAnthropicError(err: unknown): RouterError {
       detail: { reason: err.message },
     });
   }
-  return new RouterError('unknown', err instanceof Error ? err.message : 'adapter failure');
+  return new RouterError('unknown', errorText(err, 'adapter failure'));
 }

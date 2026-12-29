@@ -6,6 +6,7 @@
 import { createHash } from 'node:crypto';
 import { eq, sql as dsql } from 'drizzle-orm';
 import { createDb } from '../src/db/client.js';
+import { errorText } from '../src/lib/db-error.js';
 import { hashPassword } from '../src/lib/password.js';
 import {
   appTokens,
@@ -254,5 +255,8 @@ if (entry.endsWith('seed.ts') || entry.endsWith('seed.js')) {
     process.stderr.write('DATABASE_URL is required\n');
     process.exit(1);
   }
-  await seed(url, (m) => process.stdout.write(m + '\n'));
+  await seed(url, (m) => process.stdout.write(m + '\n')).catch((err: unknown) => {
+    process.stderr.write(`seed failed: ${errorText(err)}\n`);
+    process.exit(1);
+  });
 }

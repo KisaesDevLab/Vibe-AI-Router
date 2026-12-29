@@ -32,6 +32,7 @@ import {
   type LivePricingReport,
 } from './live-pricing.js';
 import { loadCuratedIds } from './sync.js';
+import { errorText } from '../lib/db-error.js';
 
 export interface ProviderRefreshOptions {
   /** restrict to one firm's providers (console); absent → every firm (nightly) */
@@ -56,8 +57,7 @@ export interface ProviderRefreshReport {
   pricingErrors: string[];
 }
 
-const reasonOf = (err: unknown): string =>
-  (err instanceof Error ? err.message : 'unknown error').slice(0, 200);
+const reasonOf = (err: unknown): string => errorText(err, 'unknown error').slice(0, 200);
 
 export async function refreshProviderCatalog(
   db: Db,

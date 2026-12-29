@@ -9,6 +9,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import postgres from 'postgres';
+import { errorText } from '../src/lib/db-error.js';
 
 const MIGRATIONS_DIR = join(dirname(fileURLToPath(import.meta.url)), 'migrations');
 
@@ -53,14 +54,19 @@ export async function migrate(
     for (const name of targets) {
       const file = join(MIGRATIONS_DIR, name, direction === 'up' ? 'up.sql' : 'down.sql');
       const body = await readFile(file, 'utf8');
-      await sql.begin(async (tx) => {
-        await tx.unsafe(body);
-        if (direction === 'up') {
-          await tx`INSERT INTO _migrations (name) VALUES (${name})`;
-        } else {
-          await tx`DELETE FROM _migrations WHERE name = ${name}`;
-        }
-      });
+      try {
+        await sql.begin(async (tx) => {
+          await tx.unsafe(body);
+          if (direction === 'up') {
+            await tx`INSERT INTO _migrations (name) VALUES (${name})`;
+          } else {
+            await tx`DELETE FROM _migrations WHERE name = ${name}`;
+          }
+        });
+      } catch (err) {
+        log(`${direction} failed: ${name}`);
+        throw err;
+      }
       log(`${direction}: ${name}`);
       ran.push(name);
     }
@@ -94,12 +100,16 @@ if (entry.endsWith('migrate.ts') || entry.endsWith('migrate.js')) {
   }
   const cmd = process.argv[2] ?? 'up';
   const write = (m: string): void => void process.stdout.write(m + '\n');
+  const stop = (err: unknown): never => {
+    process.stderr.write(`migration stopped: ${errorText(err)}\n`);
+    process.exit(1);
+  };
   if (cmd === 'status') {
-    const rows = await status(url);
+    const rows = await status(url).catch(stop);
     for (const r of rows) write(`${r.applied ? '[x]' : '[ ]'} ${r.name}`);
   } else if (cmd === 'up' || cmd === 'down') {
     const steps = process.argv[3] ? Number(process.argv[3]) : undefined;
-    const ran = await migrate(url, cmd, cmd === 'up' ? (steps ?? Infinity) : (steps ?? 1), write);
+    const ran = await migrate(url, cmd, cmd === 'up' ? (steps ?? Infinity) : (steps ?? 1), write).catch(stop);
     write(ran.length ? `${ran.length} migration(s) ${cmd}` : 'nothing to do');
   } else {
     process.stderr.write(`unknown command: ${cmd}\n`);

@@ -9,6 +9,7 @@ import { createDb } from '../src/db/client.js';
 import { usageLedger } from '../db/schema.js';
 import { pricingAt } from '../src/catalog/service.js';
 import { computeCost } from '../src/ledger/cost.js';
+import { errorText } from '../src/lib/db-error.js';
 
 const out = (m: string): void => void process.stdout.write(m + '\n');
 
@@ -80,6 +81,6 @@ async function main(): Promise<void> {
 }
 
 main().catch((e: unknown) => {
-  process.stderr.write(String(e instanceof Error ? e.message : e) + '\n');
+  process.stderr.write(errorText(e, String(e)) + '\n');
   process.exit(1);
 });

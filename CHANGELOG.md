@@ -5,6 +5,12 @@ the **first public release is `0.0.1`** — the code has never run against a rea
 model server, or production traffic. The number reflects deployment maturity, not feature
 completeness. See "Not yet verified" in the README.
 
+## Unreleased
+
+- **Database errors are logged without query values.** A log line, an audit entry or an answer about a
+  failed query now gives the error's type and code (for example `23505`), not the statement and its
+  parameters. The same goes for migrations, first-run setup and the maintenance scripts.
+
 ## 0.0.28 — 2026-10-01
 
 - **Refresh models and pricing from linked providers (Q-101).** One pass pulls the current
