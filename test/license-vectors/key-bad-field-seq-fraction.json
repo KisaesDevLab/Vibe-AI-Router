@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-field-seq-fraction",
+  "description": "seq must be a whole number.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcuNSwiZmlybSI6eyJpZCI6ImZpcm1fMDFKVEVTVEZJUk0wMDAwMDAwMDAwMDAwMDAwIiwibmFtZSI6IkV4YW1wbGUgQ1BBIExMQyJ9LCJpc3N1ZWQiOiIyMDI2LTEyLTE1IiwiZW50aXRsZW1lbnRzIjpbeyJwcm9kdWN0IjoibXlib29rcyIsImxldmVsIjoicHJvIiwic2VhdHMiOjQsIm1ham9yIjoxLCJmcmVlX21ham9yc191bnRpbCI6IjIwMjgtMTItMTUifV19.rEIuf740bJMxUmMMk7Db5EhIuw3G4XnAE2tGVT1Ktdtcl2VHotVGe850bpXbN4J_y15wGP4iIeDXDtOiJiAcDQ"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

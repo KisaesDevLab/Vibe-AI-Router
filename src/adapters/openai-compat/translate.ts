@@ -15,6 +15,7 @@ import { EMPTY_USAGE } from '../../gateway/envelope.js';
 import type { ExecuteContext } from '../../gateway/adapter-types.js';
 import { RouterError, type ErrorCode } from '../../gateway/errors.js';
 import { ProviderHttpError } from '../http.js';
+import { errorText } from '../../lib/db-error.js';
 
 // ── flavor detection ─────────────────────────────────────────────────────────
 
@@ -362,7 +363,7 @@ export function mapProviderError(err: unknown): RouterError {
       detail: { reason: err.message },
     });
   }
-  return new RouterError('unknown', err instanceof Error ? err.message : 'adapter failure');
+  return new RouterError('unknown', errorText(err, 'adapter failure'));
 }
 
 /** char-based fallback when a provider omits usage entirely (3.6) — flagged estimated. */

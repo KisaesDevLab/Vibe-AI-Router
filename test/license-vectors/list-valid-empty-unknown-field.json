@@ -1,0 +1,20 @@
+{
+  "name": "list-valid-empty-unknown-field",
+  "description": "An empty list; unknown fields ignored.",
+  "kind": "revocations",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "list": "VMFR1.eyJraWQiOiJrdGVzdCIsImlzc3VlZCI6IjIwMjYtMTItMDEiLCJzZXEiOjAsImtleV9pZHMiOltdLCJub3RlIjoieCJ9.ABb5Jk_1fuznpDDzUUQa3nYWqvFNUo12IytzVZUoFTOu8NrlkrViGosRbFd1a-2qVGL4Ue2bNT3WnCNCAMmsCQ"
+  },
+  "expected": {
+    "list": {
+      "issued": "2026-12-01",
+      "key_ids": [],
+      "kid": "ktest",
+      "seq": 0
+    },
+    "ok": true
+  }
+}

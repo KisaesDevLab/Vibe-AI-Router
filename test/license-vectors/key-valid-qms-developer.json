@@ -1,0 +1,40 @@
+{
+  "name": "key-valid-qms-developer",
+  "description": "A Developer line for Vibe QMS: no seats.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi0wUU1TLUQwMDEiLCJzZXEiOjMsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6InFtcyIsImxldmVsIjoiZGV2ZWxvcGVyIiwibWFqb3IiOjEsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOC0xMi0xNSJ9XX0.39ZeFf_Fy2U_qlSQGeT3dOjFuPpDL7GuPQFp-sbQIsNMxEg2W8dNsgaT3Tcfj8wRQT464OGu5ar5pua8I6oCAQ",
+    "product": "qms"
+  },
+  "expected": {
+    "licensed_to": "Licensed to Example CPA LLC",
+    "line": {
+      "free_majors_until": "2028-12-15",
+      "level": "developer",
+      "major": 1,
+      "product": "qms"
+    },
+    "ok": true,
+    "payload": {
+      "entitlements": [
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "developer",
+          "major": 1,
+          "product": "qms"
+        }
+      ],
+      "firm": {
+        "id": "firm_01JTESTFIRM0000000000000000",
+        "name": "Example CPA LLC"
+      },
+      "issued": "2026-12-15",
+      "key_id": "VMF-0QMS-D001",
+      "kid": "ktest",
+      "seq": 3
+    }
+  }
+}

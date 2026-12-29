@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { api, ApiError } from '../api';
+import { LicenseCard } from './License';
 
 interface SettingsShape {
   scrubber_mode?: 'block' | 'redact' | 'warn';
@@ -9,7 +10,14 @@ interface SettingsShape {
   budgets?: { firm_monthly_cents?: number; soft_pct?: number };
 }
 
-export function Settings(): JSX.Element {
+export function Settings({
+  license,
+  onLicenseChange,
+}: {
+  /** whether this version knows license keys at all */
+  license: boolean;
+  onLicenseChange: () => void;
+}): JSX.Element {
   const [settings, setSettings] = useState<SettingsShape>({});
   const [firm, setFirm] = useState('');
   const [saved, setSaved] = useState('');
@@ -129,6 +137,7 @@ export function Settings(): JSX.Element {
       <button className="primary" onClick={() => void save()}>Save settings</button>
 
       <AdminAccount />
+      {license && <LicenseCard onChange={onLicenseChange} />}
     </>
   );
 }

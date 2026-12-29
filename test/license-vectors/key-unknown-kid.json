@@ -1,0 +1,15 @@
+{
+  "name": "key-unknown-kid",
+  "description": "kid not in the trusted keys.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrb3RoZXIiLCJrZXlfaWQiOiJWTUYtN1EyTS1LNFREIiwic2VxIjo3LCJmaXJtIjp7ImlkIjoiZmlybV8wMUpURVNURklSTTAwMDAwMDAwMDAwMDAwMDAiLCJuYW1lIjoiRXhhbXBsZSBDUEEgTExDIn0sImlzc3VlZCI6IjIwMjYtMTItMTUiLCJlbnRpdGxlbWVudHMiOlt7InByb2R1Y3QiOiJteWJvb2tzIiwibGV2ZWwiOiJwcm8iLCJzZWF0cyI6NCwibWFqb3IiOjEsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOC0xMi0xNSJ9XX0.mfZEjjplT7sTEeGrZ8rJh0r3_8yXFEUkxkVlRvnNsnGGTYBnFgTmvCyxb1GWHN0FMxZbW7ffK7SHsYZUzzYADg"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "unknown_kid"
+  }
+}

@@ -105,6 +105,8 @@ export interface Me {
   email: string;
   role: string;
   firm?: string;
+  /** the firm on the license key in use, or null; absent while the version knows no license keys */
+  licensedTo?: string | null;
 }
 
 export interface CredentialMeta {

@@ -5,6 +5,17 @@ the **first public release is `0.0.1`** — the code has never run against a rea
 model server, or production traffic. The number reflects deployment maturity, not feature
 completeness. See "Not yet verified" in the README.
 
+## Unreleased
+
+- **Database errors are logged without query values.** A log line, an audit entry or an answer about a
+  failed query now gives the error's type and code (for example `23505`), not the statement and its
+  parameters. The same goes for migrations, first-run setup and the maintenance scripts.
+- **Optional "Licensed to <firm name>" at the foot of the menu (Q-102), asleep in this version.**
+  A license key is optional in this version: it only shows your firm's name at the foot of the menu.
+  No feature depends on it. Once a release ships a signing key, a firm that has a license key for any
+  Vibe app can add it on **Settings**, or mount it read-only (`VIBE_LICENSE_FILE`). Until then there is
+  no License section, no new endpoint, and the file is not read.
+
 ## 0.0.28 — 2026-10-01
 
 - **Refresh models and pricing from linked providers (Q-101).** One pass pulls the current

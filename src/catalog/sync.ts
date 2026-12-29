@@ -11,6 +11,7 @@ import { z } from 'zod';
 import { and, eq, inArray, not } from 'drizzle-orm';
 import type { Db } from '../db/client.js';
 import { modelPricing, models, type ProviderKind } from '../../db/schema.js';
+import { errorText } from '../lib/db-error.js';
 
 /**
  * The vendored feed sits at <repo>/data/. Its path relative to THIS file differs between the
@@ -321,7 +322,7 @@ export async function syncCatalog(
       await syncOneModel(db, entry, byCanonical.get(entry.canonicalId), now, report);
     } catch (err) {
       // one malformed/racing entry must never abort the whole nightly sync
-      report.skipped.push(`${entry.canonicalId} (${err instanceof Error ? err.message : 'error'})`);
+      report.skipped.push(`${entry.canonicalId} (${errorText(err, 'error')})`);
     }
   }
 

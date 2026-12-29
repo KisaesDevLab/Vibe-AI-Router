@@ -1,0 +1,15 @@
+{
+  "name": "list-bad-key-id",
+  "description": "Every key_ids entry must match the key_id pattern.",
+  "kind": "revocations",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "list": "VMFR1.eyJraWQiOiJrdGVzdCIsImlzc3VlZCI6IjIwMjYtMTItMjAiLCJzZXEiOjEsImtleV9pZHMiOlsiVk1GLUFBQUEtQkJCQiIsIm5vcGUiXX0.IAjh0rsb3-pcquWYmeLQ8e4Bin6XjyiojFuua78IdGKh3UJEly345jno4eoLOcnUiiQtnhZ_8oY8HoUn3GZ6Bg"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

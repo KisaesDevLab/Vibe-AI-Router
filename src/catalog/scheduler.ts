@@ -12,6 +12,7 @@ import { loadVendoredFeed, syncCatalog, type DiffReport } from './sync.js';
 import { findRetiredModelReferences } from './service.js';
 import { refreshProviderCatalog } from './refresh.js';
 import { findInvalidBindings, findUnacknowledgedThirdPartyBindings } from '../policy/save.js';
+import { errorText } from '../lib/db-error.js';
 
 /** Live-endpoint model discovery (Q-082): supply a key resolver to enable it, omit to skip. */
 export type GetApiKey = (providerId: string) => Promise<string | undefined>;
@@ -88,7 +89,7 @@ export async function runCatalogSync(
         event: 'catalog_sync_failed',
         detail: {
           source: 'vendored:litellm',
-          reason: (err instanceof Error ? err.message : 'unknown').slice(0, 500),
+          reason: errorText(err).slice(0, 500),
         },
       }).catch(() => {});
     }

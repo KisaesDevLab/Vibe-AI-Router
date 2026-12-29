@@ -1,0 +1,40 @@
+{
+  "name": "key-valid-developer",
+  "description": "Developer line: no seats.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi1EM1YwLTAwMDEiLCJzZXEiOjEsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6ImNsaWVudGxlZGdlciIsImxldmVsIjoiZGV2ZWxvcGVyIiwibWFqb3IiOjEsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOC0xMi0xNSJ9XX0.gjwZfl97B3fmNgoN1o_HxPzokaXtLaILiFm-8190ZQ7z-b5zPuib5o7496sHCf1tF3LwdSHQ_SyvGJq9Z26_Dw",
+    "product": "clientledger"
+  },
+  "expected": {
+    "licensed_to": "Licensed to Example CPA LLC",
+    "line": {
+      "free_majors_until": "2028-12-15",
+      "level": "developer",
+      "major": 1,
+      "product": "clientledger"
+    },
+    "ok": true,
+    "payload": {
+      "entitlements": [
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "developer",
+          "major": 1,
+          "product": "clientledger"
+        }
+      ],
+      "firm": {
+        "id": "firm_01JTESTFIRM0000000000000000",
+        "name": "Example CPA LLC"
+      },
+      "issued": "2026-12-15",
+      "key_id": "VMF-D3V0-0001",
+      "kid": "ktest",
+      "seq": 1
+    }
+  }
+}

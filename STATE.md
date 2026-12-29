@@ -2,6 +2,13 @@
 
 Newest first. Updated after every meaningful change (suite build-kit convention).
 
+## 2026-12-28 — unreleased: optional "Licensed to <firm name>" (Q-102)
+
+A license key, saved on Settings or mounted as a file, shows the firm's name at the foot of the menu
+and does nothing else (`src/license/`, `src/admin-api/license.ts`). No signing key ships yet, so the
+feature is asleep and nothing differs for anyone. Typecheck, lint, builds, full suite (514, against
+Postgres) and the browser smoke test green.
+
 ## 2026-10-01 — 0.0.28: live model + pricing refresh from linked providers (Q-101)
 
 `refreshProviderCatalog` pulls models for every linked DigitalOcean and Anthropic provider

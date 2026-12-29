@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-field-issued-timestamp",
+  "description": "issued is a date, not a timestamp.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNVQwMDowMDowMFoiLCJlbnRpdGxlbWVudHMiOlt7InByb2R1Y3QiOiJteWJvb2tzIiwibGV2ZWwiOiJwcm8iLCJzZWF0cyI6NCwibWFqb3IiOjEsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOC0xMi0xNSJ9XX0.wmu0QUSxWuT_zlsV9aUBy6kX-OKgRrE3sGVWWCPuuMlzs-YfRTkxA4GUSFeJ8Wvw7eU0ICRzMFt719KZNGdUBg"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

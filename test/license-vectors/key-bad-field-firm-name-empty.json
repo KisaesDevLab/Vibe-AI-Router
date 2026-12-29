@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-field-firm-name-empty",
+  "description": "firm.name must be a non-empty string.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiIifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsInNlYXRzIjo0LCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In1dfQ.mtF5J3KISGRhIy1JqbkLTH48Svro3aU3U1wRp9GipqsSC3cP6AzcS8-k5wmbAi_im3EY48VI7Vm00LoA8OkRBA"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

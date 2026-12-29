@@ -25,6 +25,7 @@ import { firms, modelPricing, models, providers, users } from '../../db/schema.j
 import { hashPassword } from '../lib/password.js';
 import { loadVendoredFeed, syncCatalog } from '../catalog/sync.js';
 import { applyDefaultPack } from '../policy/pack.js';
+import { errorText } from '../lib/db-error.js';
 
 const out = (m: string): void => void process.stdout.write(m + '\n');
 
@@ -124,7 +125,7 @@ export async function bootstrapFirm(databaseUrl: string): Promise<void> {
       const report = await syncCatalog(db, feed, { source: 'vendored:litellm', sourceSha256: sha256 });
       out(`catalog: +${report.added.length} models, ${report.pricingChanged.length} priced`);
     } catch (err) {
-      out(`catalog sync skipped: ${err instanceof Error ? err.message : 'unknown'}`);
+      out(`catalog sync skipped: ${errorText(err)}`);
     }
 
     // 5 — the actual served local model as a custom entry. The feed cannot know which model
@@ -194,5 +195,8 @@ if (entry.endsWith('bootstrap-firm.ts') || entry.endsWith('bootstrap-firm.js')) 
     process.stderr.write('DATABASE_URL is required\n');
     process.exit(1);
   }
-  await bootstrapFirm(url);
+  await bootstrapFirm(url).catch((err: unknown) => {
+    process.stderr.write(`bootstrap failed: ${errorText(err)}\n`);
+    process.exit(1);
+  });
 }

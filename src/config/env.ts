@@ -102,6 +102,11 @@ const envSchema = z.object({
    * validation, to reject enum misses.
    */
   ROUTER_SCHEMA_VALIDATION: z.enum(['structural', 'strict']).default('structural'),
+  /**
+   * Optional license-key file, mounted read-only. It only shows the firm's name in the menu, and it
+   * is not read until a version ships a signing key (src/license/shipped.ts). Empty = no file.
+   */
+  VIBE_LICENSE_FILE: z.string().default('/run/vibe/license.vmf'),
 });
 
 export type Env = z.infer<typeof envSchema>;

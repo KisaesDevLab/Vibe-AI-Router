@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-base64-trailing-bits",
+  "description": "Changing only the unused trailing bits of the signature's last character is rejected.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsInNlYXRzIjo0LCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In1dfQ.SiKqF5F1udI-OEXZ2ZPM0V7e_YlrnuDd0SRF-YgDpwWTo3pBTq5NUFvFxJEGMQotqMgwuxhsSzdgphUMtMMkBx"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_base64"
+  }
+}

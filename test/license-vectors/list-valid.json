@@ -1,0 +1,23 @@
+{
+  "name": "list-valid",
+  "description": "A signed list.",
+  "kind": "revocations",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "list": "VMFR1.eyJraWQiOiJrdGVzdCIsImlzc3VlZCI6IjIwMjYtMTItMjAiLCJzZXEiOjEyLCJrZXlfaWRzIjpbIlZNRi1BQUFBLUJCQkIiLCJWTUYtN1EyTS1LNFREIl19.lS8a4yk7BPFfROL2lvAnWRcPdsFhDyAR_HfQWP9Zt92o__oYA-VXxWYJ8Rq3cNMWomlH9vhU1QPJO3oLfGvKAA"
+  },
+  "expected": {
+    "list": {
+      "issued": "2026-12-20",
+      "key_ids": [
+        "VMF-AAAA-BBBB",
+        "VMF-7Q2M-K4TD"
+      ],
+      "kid": "ktest",
+      "seq": 12
+    },
+    "ok": true
+  }
+}

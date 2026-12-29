@@ -1,0 +1,16 @@
+{
+  "name": "key-revoked-but-tampered",
+  "description": "Signature failure is reported before revocation.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsInNlYXRzIjo1LCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In1dfQ.SiKqF5F1udI-OEXZ2ZPM0V7e_YlrnuDd0SRF-YgDpwWTo3pBTq5NUFvFxJEGMQotqMgwuxhsSzdgphUMtMMkBw",
+    "revocations": "VMFR1.eyJraWQiOiJrdGVzdCIsImlzc3VlZCI6IjIwMjYtMTItMjAiLCJzZXEiOjEyLCJrZXlfaWRzIjpbIlZNRi1BQUFBLUJCQkIiLCJWTUYtN1EyTS1LNFREIl19.lS8a4yk7BPFfROL2lvAnWRcPdsFhDyAR_HfQWP9Zt92o__oYA-VXxWYJ8Rq3cNMWomlH9vhU1QPJO3oLfGvKAA"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_signature"
+  }
+}

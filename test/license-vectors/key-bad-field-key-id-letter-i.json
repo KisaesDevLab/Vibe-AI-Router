@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-field-key-id-letter-i",
+  "description": "key_id excludes I, L, O and U.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEkiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsInNlYXRzIjo0LCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In1dfQ.BNmli4yUMAAEIaW2PCj2Jc-xuyWfMxsuTAgK_HgR9qL2DVceGYSzsusB--93ge7SaSqRnw7YYm_w1Jx7CetEAw"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

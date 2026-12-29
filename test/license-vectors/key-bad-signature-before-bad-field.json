@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-signature-before-bad-field",
+  "description": "A bad signature is reported before bad fields.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOi03LCJmaXJtIjp7ImlkIjoiZmlybV8wMUpURVNURklSTTAwMDAwMDAwMDAwMDAwMDAiLCJuYW1lIjoiRXhhbXBsZSBDUEEgTExDIn0sImlzc3VlZCI6IjIwMjYtMTItMTUiLCJlbnRpdGxlbWVudHMiOlt7InByb2R1Y3QiOiJteWJvb2tzIiwibGV2ZWwiOiJwcm8iLCJzZWF0cyI6NCwibWFqb3IiOjEsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOC0xMi0xNSJ9XX0.SiKqF5F1udI-OEXZ2ZPM0V7e_YlrnuDd0SRF-YgDpwWTo3pBTq5NUFvFxJEGMQotqMgwuxhsSzdgphUMtMMkBw"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_signature"
+  }
+}

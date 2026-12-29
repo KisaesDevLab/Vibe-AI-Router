@@ -1,0 +1,45 @@
+{
+  "name": "key-valid-qms-flat",
+  "description": "Vibe QMS is flat per firm like Portal: a pro line with no seats.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "build": {
+      "major": 1,
+      "major_released_on": "2026-06-01"
+    },
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi0wUU1TLUEwMDEiLCJzZXEiOjIsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6InFtcyIsImxldmVsIjoicHJvIiwibWFqb3IiOjEsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOC0xMi0xNSJ9XX0.oqqS7ta9Q05GPJv1HzLPyUTyLZbG7VSZWsBn3aWrEysWL8cXTsyYO4Iuo1xW_-uoeEdvD5yTEzp3okwuKb-rBw",
+    "product": "qms"
+  },
+  "expected": {
+    "licensed_to": "Licensed to Example CPA LLC",
+    "line": {
+      "free_majors_until": "2028-12-15",
+      "level": "pro",
+      "major": 1,
+      "product": "qms"
+    },
+    "ok": true,
+    "payload": {
+      "entitlements": [
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "pro",
+          "major": 1,
+          "product": "qms"
+        }
+      ],
+      "firm": {
+        "id": "firm_01JTESTFIRM0000000000000000",
+        "name": "Example CPA LLC"
+      },
+      "issued": "2026-12-15",
+      "key_id": "VMF-0QMS-A001",
+      "kid": "ktest",
+      "seq": 2
+    },
+    "pro_allowed": true
+  }
+}

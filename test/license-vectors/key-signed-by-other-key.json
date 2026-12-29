@@ -1,0 +1,15 @@
+{
+  "name": "key-signed-by-other-key",
+  "description": "kid names a trusted key but another key signed it.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsInNlYXRzIjo0LCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In1dfQ.DLx4gd6GX6YevRoN-yLf30_THP61GaevlfgA7l8k5ZVyIU7KNTijBlkrDOLL5B-53ZCIVNNta9wTCpn_GjU5Aw"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_signature"
+  }
+}
