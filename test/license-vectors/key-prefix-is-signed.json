@@ -1,0 +1,15 @@
+{
+  "name": "key-prefix-is-signed",
+  "description": "Signed with the VMFR1. prefix but presented as VMF1.: the prefix is part of the signing input.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsInNlYXRzIjo0LCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In1dfQ.VxfLS9OlcmH0EUKP5XstWkceJ80z_NoAysN5NxmkcVh0MRVPtw5XeFSB0SigdnQ0yY4bxtXH8qMH47L15hMaBA"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_signature"
+  }
+}

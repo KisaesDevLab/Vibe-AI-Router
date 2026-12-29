@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-field-seq-negative",
+  "description": "seq is an integer of at least 0.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOi0xLCJmaXJtIjp7ImlkIjoiZmlybV8wMUpURVNURklSTTAwMDAwMDAwMDAwMDAwMDAiLCJuYW1lIjoiRXhhbXBsZSBDUEEgTExDIn0sImlzc3VlZCI6IjIwMjYtMTItMTUiLCJlbnRpdGxlbWVudHMiOlt7InByb2R1Y3QiOiJteWJvb2tzIiwibGV2ZWwiOiJwcm8iLCJzZWF0cyI6NCwibWFqb3IiOjEsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOC0xMi0xNSJ9XX0.nX6GgG9jZWlhGXJhQIO5Hxdtc9oFG1kGJjn60H-tM18YH7_kj7k59tiEsceTSk2Epby0ht5CGTxXPNl5yTNPDQ"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

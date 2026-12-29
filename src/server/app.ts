@@ -139,7 +139,11 @@ export function buildApp(opts: BuildAppOptions): FastifyInstance {
   }
 
   if (opts.adminApi && opts.gateway && servesConsole(role)) {
-    registerAdminApi(app, { ...opts.adminApi, deps: opts.adminApi.deps ?? opts.gateway.deps });
+    registerAdminApi(app, {
+      licenseFile: env.VIBE_LICENSE_FILE,
+      ...opts.adminApi,
+      deps: opts.adminApi.deps ?? opts.gateway.deps,
+    });
 
     // serve the built admin UI when present (production container; dev uses vite proxy).
     // path differs between tsx (src/server) and compiled (dist/src/server) layouts:

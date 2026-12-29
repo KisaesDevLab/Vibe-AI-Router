@@ -1,0 +1,15 @@
+{
+  "name": "list-missing-key-ids",
+  "description": "key_ids is required.",
+  "kind": "revocations",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "list": "VMFR1.eyJraWQiOiJrdGVzdCIsImlzc3VlZCI6IjIwMjYtMTItMjAiLCJzZXEiOjF9.kfZIeeqr9t7PWuDAmtlFoJffMVOjyiNFTY7AlS3WJjAFYO7OcVlIjrx5twkk2wM472RExFtBwY70EvAMlUGXBw"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

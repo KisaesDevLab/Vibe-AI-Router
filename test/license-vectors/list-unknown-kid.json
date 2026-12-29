@@ -1,0 +1,15 @@
+{
+  "name": "list-unknown-kid",
+  "description": "Signed by a key that is not trusted.",
+  "kind": "revocations",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "list": "VMFR1.eyJraWQiOiJrb3RoZXIiLCJpc3N1ZWQiOiIyMDI2LTEyLTIwIiwic2VxIjoxLCJrZXlfaWRzIjpbXX0.vUuw56vk9kFwtSKUp6lkkn4TWBekQFdujUEHT7Oa7KYIRJGXVFF43hFA169iMzo0A0FH0oGD9_GRlKX3fYAVBw"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "unknown_kid"
+  }
+}

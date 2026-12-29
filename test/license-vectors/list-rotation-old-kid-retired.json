@@ -1,0 +1,15 @@
+{
+  "name": "list-rotation-old-kid-retired",
+  "description": "A list signed with a retired (e.g. leaked) kid is unknown_kid: release pipelines need a list signed with the new kid.",
+  "kind": "revocations",
+  "trusted_keys": {
+    "kother": "XT_x2TZPHHyGHZcN_c7GotgP0Bj1XkP4mjlqA_0M_pM"
+  },
+  "input": {
+    "list": "VMFR1.eyJraWQiOiJrdGVzdCIsImlzc3VlZCI6IjIwMjYtMTItMjAiLCJzZXEiOjEyLCJrZXlfaWRzIjpbIlZNRi1BQUFBLUJCQkIiLCJWTUYtN1EyTS1LNFREIl19.lS8a4yk7BPFfROL2lvAnWRcPdsFhDyAR_HfQWP9Zt92o__oYA-VXxWYJ8Rq3cNMWomlH9vhU1QPJO3oLfGvKAA"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "unknown_kid"
+  }
+}

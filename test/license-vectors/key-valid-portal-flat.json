@@ -1,0 +1,40 @@
+{
+  "name": "key-valid-portal-flat",
+  "description": "Portal is flat per firm: a pro line with no seats.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi1QMFJULUEwMDEiLCJzZXEiOjIsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6InBvcnRhbCIsImxldmVsIjoicHJvIiwibWFqb3IiOjEsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOC0xMi0xNSJ9XX0.1ATnlk2ZKsBMYQJMTAIGBZmQBYlKh4QrDcbDUXIlSW8nkCLoaX4HCnJ3S3-nTk40zDfPgQJqtGrpBFvzW3WGCw",
+    "product": "portal"
+  },
+  "expected": {
+    "licensed_to": "Licensed to Example CPA LLC",
+    "line": {
+      "free_majors_until": "2028-12-15",
+      "level": "pro",
+      "major": 1,
+      "product": "portal"
+    },
+    "ok": true,
+    "payload": {
+      "entitlements": [
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "pro",
+          "major": 1,
+          "product": "portal"
+        }
+      ],
+      "firm": {
+        "id": "firm_01JTESTFIRM0000000000000000",
+        "name": "Example CPA LLC"
+      },
+      "issued": "2026-12-15",
+      "key_id": "VMF-P0RT-A001",
+      "kid": "ktest",
+      "seq": 2
+    }
+  }
+}

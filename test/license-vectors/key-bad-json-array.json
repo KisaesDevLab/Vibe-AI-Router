@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-json-array",
+  "description": "Payload JSON must be an object.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.WzEsMiwzXQ.BxLje4-UMC0DlzWtOMn-ygZH5FiZAffrTmP61zh5o9IR4q3Q0qAIonwwnlAYkacgE_NfyfEifRAWICVIsEKBDQ"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_json"
+  }
+}

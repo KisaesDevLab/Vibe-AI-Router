@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-field-seats-on-developer",
+  "description": "seats must be absent on a developer line.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6ImNsaWVudGxlZGdlciIsImxldmVsIjoiZGV2ZWxvcGVyIiwic2VhdHMiOjEsIm1ham9yIjoxLCJmcmVlX21ham9yc191bnRpbCI6IjIwMjgtMTItMTUifV19.2dyNGbEAWBEzCuZBDEOGZI6q4UoRqpTxLG38EV4PEjm3ixjahauprhuWXlWbLxW7H6DkipQ_jD_ll5LUsCarCA"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

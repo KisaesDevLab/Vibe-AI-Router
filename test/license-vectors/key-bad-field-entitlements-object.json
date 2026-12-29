@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-field-entitlements-object",
+  "description": "entitlements must be an array.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6eyJ4Ijp7InByb2R1Y3QiOiJteWJvb2tzIiwibGV2ZWwiOiJwcm8iLCJzZWF0cyI6NCwibWFqb3IiOjEsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOC0xMi0xNSJ9fX0.GmXPKHV15HQpxLbCcA7vWJSjbUuuQFOAujZ9YyzhtCPBHl7DyL3-jA_7wuOUN6PWZSAOo5ZdKDmYzLNtpeQ1Bg"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

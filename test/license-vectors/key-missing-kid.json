@@ -1,0 +1,15 @@
+{
+  "name": "key-missing-kid",
+  "description": "No kid: bad_field, before the signature is checked.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJrZXlfaWQiOiJWTUYtN1EyTS1LNFREIn0.UQ1fm_TcW8t3l99b6iDsXo8BCfu6XoeLO2IdkZ9si1LXZ3N4mjVVl_jQOPStFZtZP53qXyRxC2JYmN4G1nYWCw"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

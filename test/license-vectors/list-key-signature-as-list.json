@@ -1,0 +1,15 @@
+{
+  "name": "list-key-signature-as-list",
+  "description": "Signed with the VMF1. prefix but presented as VMFR1.",
+  "kind": "revocations",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "list": "VMFR1.eyJraWQiOiJrdGVzdCIsImlzc3VlZCI6IjIwMjYtMTItMjAiLCJzZXEiOjEsImtleV9pZHMiOltdfQ.iilDO8MPurtdPeiOUYJdKj3r05-Ptd-D5HAt8kzlPQAnHro1iB5Y8UiVqs5K9HNF_wf_jhD3Tm_ItN1OEt8ECQ"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_signature"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "key-valid-all-seat-products",
+  "description": "practice, clientledger and clientledger_tb are seat-counted pro products.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi1TRUFULVBSMEQiLCJzZXEiOjMsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0yMCIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6InByYWN0aWNlIiwibGV2ZWwiOiJwcm8iLCJzZWF0cyI6MywibWFqb3IiOjEsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOC0xMi0xNSJ9LHsicHJvZHVjdCI6ImNsaWVudGxlZGdlciIsImxldmVsIjoicHJvIiwic2VhdHMiOjEsIm1ham9yIjoxLCJmcmVlX21ham9yc191bnRpbCI6IjIwMjgtMTItMTUifSx7InByb2R1Y3QiOiJjbGllbnRsZWRnZXJfdGIiLCJsZXZlbCI6InBybyIsInNlYXRzIjo1LCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In1dfQ._Nr0-FFbhA4SH9Go6qeTR4DGHvJMiuaJ-knKB6Bt5Dx7I0cG8ARjBO1RArxmGg8nqDWyznDLDCmIyeEWViXiBw",
+    "product": "clientledger_tb"
+  },
+  "expected": {
+    "licensed_to": "Licensed to Example CPA LLC",
+    "line": {
+      "free_majors_until": "2028-12-15",
+      "level": "pro",
+      "major": 1,
+      "product": "clientledger_tb",
+      "seats": 5
+    },
+    "ok": true,
+    "payload": {
+      "entitlements": [
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "pro",
+          "major": 1,
+          "product": "practice",
+          "seats": 3
+        },
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "pro",
+          "major": 1,
+          "product": "clientledger",
+          "seats": 1
+        },
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "pro",
+          "major": 1,
+          "product": "clientledger_tb",
+          "seats": 5
+        }
+      ],
+      "firm": {
+        "id": "firm_01JTESTFIRM0000000000000000",
+        "name": "Example CPA LLC"
+      },
+      "issued": "2026-12-20",
+      "key_id": "VMF-SEAT-PR0D",
+      "kid": "ktest",
+      "seq": 3
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "newer-same-day-higher-seq",
+  "description": "Same issued date: the higher seq wins.",
+  "kind": "newer_key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "a": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi1ORVcwLTAwMDQiLCJzZXEiOjgsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsInNlYXRzIjo0LCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In1dfQ.LvikeX56F2mqo4bFJiDQ8YmFca_QAU2CXbD08TNCQVSlRvnNSsNGlRFe6HxfU9UreftYWq4EcpOcMmZWp66WDA",
+    "b": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi1ORVcwLTAwMDMiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsInNlYXRzIjo0LCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In1dfQ.hWaAruSDMAqYI-gC7L5hQmkXpBC28SuK2__Eveefi-5c9VJ4MfYF_ncAzwG4pZ4STxuEG9pVflLFVXCcuxlACw"
+  },
+  "expected": {
+    "newer": true
+  }
+}

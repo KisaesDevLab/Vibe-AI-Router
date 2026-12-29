@@ -1,0 +1,61 @@
+{
+  "name": "key-valid-multi-product",
+  "description": "Several products in one key; line order is kept.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi1NNE5ZLTEyMzQiLCJzZXEiOjksImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNy0wMy0wMSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsInNlYXRzIjo0LCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In0seyJwcm9kdWN0IjoicG9ydGFsIiwibGV2ZWwiOiJwcm8iLCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In0seyJwcm9kdWN0IjoiY2xpZW50bGVkZ2VyIiwibGV2ZWwiOiJkZXZlbG9wZXIiLCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In0seyJwcm9kdWN0IjoidHJpYWxiYWxhbmNlIiwibGV2ZWwiOiJwcm8iLCJzZWF0cyI6MiwibWFqb3IiOjIsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOS0wMy0wMSJ9XX0.HkZw7qm8an4WYAgQVpzqzaVGgj0mK3gNPAveB-8pPNqPm9wnUdSzkrJUYDNVOY9TsIylgKwO96Ni_DtK-ThGDA",
+    "product": "trialbalance"
+  },
+  "expected": {
+    "licensed_to": "Licensed to Example CPA LLC",
+    "line": {
+      "free_majors_until": "2029-03-01",
+      "level": "pro",
+      "major": 2,
+      "product": "trialbalance",
+      "seats": 2
+    },
+    "ok": true,
+    "payload": {
+      "entitlements": [
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "pro",
+          "major": 1,
+          "product": "mybooks",
+          "seats": 4
+        },
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "pro",
+          "major": 1,
+          "product": "portal"
+        },
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "developer",
+          "major": 1,
+          "product": "clientledger"
+        },
+        {
+          "free_majors_until": "2029-03-01",
+          "level": "pro",
+          "major": 2,
+          "product": "trialbalance",
+          "seats": 2
+        }
+      ],
+      "firm": {
+        "id": "firm_01JTESTFIRM0000000000000000",
+        "name": "Example CPA LLC"
+      },
+      "issued": "2027-03-01",
+      "key_id": "VMF-M4NY-1234",
+      "kid": "ktest",
+      "seq": 9
+    }
+  }
+}

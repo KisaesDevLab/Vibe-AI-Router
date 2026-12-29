@@ -1,0 +1,35 @@
+{
+  "name": "key-rotation-new-kid-both-trusted",
+  "description": "The bulk reissue's key, signed with the new kid, verifies against the same set.",
+  "kind": "key",
+  "trusted_keys": {
+    "kother": "XT_x2TZPHHyGHZcN_c7GotgP0Bj1XkP4mjlqA_0M_pM",
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrb3RoZXIiLCJrZXlfaWQiOiJWTUYtN1EyTS1LNFRFIiwic2VxIjo4LCJmaXJtIjp7ImlkIjoiZmlybV8wMUpURVNURklSTTAwMDAwMDAwMDAwMDAwMDAiLCJuYW1lIjoiRXhhbXBsZSBDUEEgTExDIn0sImlzc3VlZCI6IjIwMjYtMTItMTYiLCJlbnRpdGxlbWVudHMiOlt7InByb2R1Y3QiOiJteWJvb2tzIiwibGV2ZWwiOiJwcm8iLCJzZWF0cyI6NCwibWFqb3IiOjEsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOC0xMi0xNSJ9XX0.5I97PRsiMo-kpVr3o8zxMEehHNwNQoo_UYJkvrRSv7sZdVhXqKJfLqeHzLTwF7BVwa5G1W12ZCiAckK1Hm9qCA"
+  },
+  "expected": {
+    "licensed_to": "Licensed to Example CPA LLC",
+    "ok": true,
+    "payload": {
+      "entitlements": [
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "pro",
+          "major": 1,
+          "product": "mybooks",
+          "seats": 4
+        }
+      ],
+      "firm": {
+        "id": "firm_01JTESTFIRM0000000000000000",
+        "name": "Example CPA LLC"
+      },
+      "issued": "2026-12-16",
+      "key_id": "VMF-7Q2M-K4TE",
+      "kid": "kother",
+      "seq": 8
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-field-seats-zero",
+  "description": "seats is at least 1.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsInNlYXRzIjowLCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In1dfQ._RlRXLNEYDQIRA7anqjbPsx7Zqz5nZ2mZYEGNgLthxPx2blZ8La9W52ce25f-7vKz1CPcCbj6SgzeVcGeNfOBA"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

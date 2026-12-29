@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-field-seats-on-portal",
+  "description": "seats must be absent on a portal line (null counts as present).",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6InBvcnRhbCIsImxldmVsIjoicHJvIiwic2VhdHMiOm51bGwsIm1ham9yIjoxLCJmcmVlX21ham9yc191bnRpbCI6IjIwMjgtMTItMTUifV19.LbO99-26PsxY28Z9qAtssO9o14OQbq8GdKJwWZPEhHI3duGQ-HalDLyjjPA4J7PjvKyozkEaY5ymg-Cn8IgoBQ"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

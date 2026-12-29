@@ -47,6 +47,14 @@ export function App(): JSX.Element {
       .catch(() => setMe(null));
   }, []);
 
+  // after a license key is saved or removed; a failure leaves the menu as it was
+  const refreshMe = (): void => {
+    api
+      .get<Me>('/admin-api/auth/me')
+      .then(setMe)
+      .catch(() => {});
+  };
+
   useEffect(() => {
     if (!me) return;
     api
@@ -79,6 +87,7 @@ export function App(): JSX.Element {
           >
             Sign out
           </button>
+          {me.licensedTo && <div className="licensed">Licensed to {me.licensedTo}</div>}
         </div>
       </nav>
       <div className="main">
@@ -100,7 +109,12 @@ export function App(): JSX.Element {
           {page === 'tokens' && <Tokens />}
           {page === 'audit' && <Audit />}
           {page === 'compliance' && <Compliance />}
-          {page === 'settings' && <Settings />}
+          {page === 'settings' && (
+            <Settings
+              license={me.role === 'admin' && me.licensedTo !== undefined}
+              onLicenseChange={refreshMe}
+            />
+          )}
         </div>
       </div>
     </div>

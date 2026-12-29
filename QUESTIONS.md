@@ -703,3 +703,12 @@ Grouped by phase. This file is the Phase 15 review agenda.
   constraint answers the json_schema probe with parseable JSON precisely because it is forced
   to — the probe route reports `cappedByKind` so the operator sees why. The adapter-level
   `capabilities()` mirror was removed: nothing gates on it and a second truth drifts.
+- [Q-102] What may a license key do here, and where does it live? → **Only show the firm's name
+  ("Licensed to …") at the foot of the menu for everyone signed in to the admin UI. No feature depends
+  on it: no trial, seat, limit, notice or feature check reads the key, and what the key covers is never
+  looked at. It is pasted or uploaded on Settings by an admin, or mounted read-only
+  (`VIBE_LICENSE_FILE`); the newest valid one wins and an older one is refused. Any failure means "no
+  name".** → least it could do. The saved key sits in `firms.settings` under `license_key`, so there
+  is no migration; the settings endpoints leave it out in both directions and only its key id is
+  audited. The verifier ships with NO signing key (`src/license/shipped.ts`), so the feature is asleep:
+  no route, no field, no file read. → adding the key is a release that edits that one file → **S**

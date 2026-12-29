@@ -1,0 +1,53 @@
+{
+  "name": "key-valid-qms-mixed",
+  "description": "Both seatless products beside a seat-counted one. A verifier older than `qms` reads the same key without its qms line.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi0wUU1TLU0wMDEiLCJzZXEiOjQsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsInNlYXRzIjo0LCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In0seyJwcm9kdWN0IjoicG9ydGFsIiwibGV2ZWwiOiJwcm8iLCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In0seyJwcm9kdWN0IjoicW1zIiwibGV2ZWwiOiJwcm8iLCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In1dfQ.GBHmUV8yzR30bKlG1aVBjh-wZU7p0feUM6L6rtmW2gjKaBHt497UmYpZrgGm6aSMLKdge_A9lHPJYG36qYJADg",
+    "product": "qms"
+  },
+  "expected": {
+    "licensed_to": "Licensed to Example CPA LLC",
+    "line": {
+      "free_majors_until": "2028-12-15",
+      "level": "pro",
+      "major": 1,
+      "product": "qms"
+    },
+    "ok": true,
+    "payload": {
+      "entitlements": [
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "pro",
+          "major": 1,
+          "product": "mybooks",
+          "seats": 4
+        },
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "pro",
+          "major": 1,
+          "product": "portal"
+        },
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "pro",
+          "major": 1,
+          "product": "qms"
+        }
+      ],
+      "firm": {
+        "id": "firm_01JTESTFIRM0000000000000000",
+        "name": "Example CPA LLC"
+      },
+      "issued": "2026-12-15",
+      "key_id": "VMF-0QMS-M001",
+      "kid": "ktest",
+      "seq": 4
+    }
+  }
+}

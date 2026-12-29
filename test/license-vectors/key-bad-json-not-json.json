@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-json-not-json",
+  "description": "Payload is not JSON.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.bm90IGpzb24.hN4vAGRtVO6lFncW7fHXnHrBUj_LGO-BMqP1Pe8sTB3QUBiIp_bzBHEfkCQPIJz4LoDGMuMKR82_cKXttR_PCg"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_json"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-field-product-not-string",
+  "description": "product must be a string, even for a line that would be ignored.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6NywibGV2ZWwiOiJwcm8iLCJzZWF0cyI6NCwibWFqb3IiOjEsImZyZWVfbWFqb3JzX3VudGlsIjoiMjAyOC0xMi0xNSJ9XX0.Wd2uwco_62FPrMDgj0-RhjfehcjaYXAuD36ngw5BcSwVe-OSepZ_zmhIXcnXKnOdse_3N76f1rxlQjxE8T3yCA"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

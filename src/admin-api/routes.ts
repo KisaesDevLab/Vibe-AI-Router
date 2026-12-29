@@ -57,6 +57,9 @@ import { buildWispData, renderWispDocx } from '../ops/wisp.js';
 import type { CredentialVault } from '../vault/service.js';
 import type { ProviderAdapter } from '../adapters/contract.js';
 import type { BreakerSnapshot } from '../resilience/breaker.js';
+import { LICENSE_SETTING, Licensing } from '../license/index.js';
+import { SHIPPED, type Shipped } from '../license/shipped.js';
+import { registerLicenseRoutes } from './license.js';
 import {
   SESSION_COOKIE,
   SessionStore,
@@ -89,6 +92,10 @@ export interface AdminApiOptions {
   fetchPricingFeed?: FetchPricingFeed;
   /** live model-list seams for /catalog/refresh — tests only */
   discoverSeams?: Parameters<typeof discoverProviderModels>[3];
+  /** optional license-key file (VIBE_LICENSE_FILE) */
+  licenseFile?: string;
+  /** what the version ships about license keys — tests only; the server never passes it */
+  licenseShipped?: Shipped;
 }
 
 /**
@@ -192,6 +199,22 @@ export function registerAdminApi(app: FastifyInstance, opts: AdminApiOptions): v
     return true;
   };
 
+  // ── license key (optional; only shows the firm's name) ─────────────────────
+  const licensing = Licensing.open(
+    opts.licenseShipped ?? SHIPPED,
+    opts.licenseFile ?? '',
+    opts.deps.log,
+  );
+  if (licensing) {
+    registerLicenseRoutes(app, {
+      db,
+      licensing,
+      requireAdmin,
+      audit: (session, keyId, action) =>
+        auditConfig(session, 'license', session.firmId, action, { key_id: keyId }),
+    });
+  }
+
   // ── auth ───────────────────────────────────────────────────────────────────
   app.post('/admin-api/auth/login', async (req, reply) => {
     const body = z.object({ email: z.string().email(), password: z.string().min(1) }).safeParse(req.body);
@@ -224,7 +247,13 @@ export function registerAdminApi(app: FastifyInstance, opts: AdminApiOptions): v
     const session = sessionOf(req);
     if (!session) return fail(reply, new RouterError('auth_error', 'not logged in'));
     const firm = await db.query.firms.findFirst({ where: eq(firms.id, session.firmId) });
-    return reply.send({ email: session.email, role: session.role, firm: firm?.name });
+    return reply.send({
+      email: session.email,
+      role: session.role,
+      firm: firm?.name,
+      // for everyone who signs in; the field is absent until a version ships a signing key
+      ...(licensing ? { licensedTo: await licensing.licensedTo(firm?.settings) } : {}),
+    });
   });
 
   // Change the logged-in admin's own login email and/or password. Requires the CURRENT
@@ -853,8 +882,14 @@ export function registerAdminApi(app: FastifyInstance, opts: AdminApiOptions): v
     const session = requireAdmin(req, reply);
     if (!session) return reply;
     const firm = await db.query.firms.findFirst({ where: eq(firms.id, session.firmId) });
-    return reply.send({ name: firm?.name, settings: firm?.settings ?? {} });
+    return reply.send({ name: firm?.name, settings: withoutLicense(firm?.settings) });
   });
+
+  /** the saved license key has its own endpoint and is never read back */
+  const withoutLicense = (settings: unknown): Record<string, unknown> => {
+    const { [LICENSE_SETTING]: _key, ...rest } = (settings ?? {}) as Record<string, unknown>;
+    return rest;
+  };
 
   const settingsSchema = z
     .object({
@@ -890,7 +925,7 @@ export function registerAdminApi(app: FastifyInstance, opts: AdminApiOptions): v
       scrubber_mode: body.data.scrubber_mode ?? null,
       changed: Object.keys(body.data).join(','),
     });
-    return reply.send({ settings: merged });
+    return reply.send({ settings: withoutLicense(merged) });
   });
 
   // ── dashboards (11.7) + live log (11.8) ────────────────────────────────────

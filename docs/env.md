@@ -38,6 +38,7 @@ Validation: `src/config/env.ts` (zod). Invalid config → the process refuses to
 | `ROUTER_VERIFY_RESPONSES` | no | `true` | verify each hop's RESULT, not just its status: a 200 with an unusable body (empty, non-JSON under a forced-JSON request, schema violation) becomes a retryable `invalid_response` so retry/fallback/breaker engage. Kill switch only — off makes any 200 a success |
 
 | `ROUTER_SCHEMA_VALIDATION` | no | `structural` | default verification mode for forced-JSON requests (Q-099): `structural` enforces `required`/`type`/`items` and audits `enum` misses as soft findings; `strict` rejects enum misses as `invalid_response` (0.0.24 behaviour). Per-request `response_format.json_schema.validation` overrides; OpenAI `strict: true` without it is treated as a strict hint |
+| `VIBE_LICENSE_FILE` | no | `/run/vibe/license.vmf` | optional license-key file, mounted read-only. A key only shows the firm's name at the foot of the menu; nothing depends on it, and a missing or bad file is no error. Not read at all until a version ships a signing key (`src/license/shipped.ts`). Empty string: no file |
 
 Test-only:
 

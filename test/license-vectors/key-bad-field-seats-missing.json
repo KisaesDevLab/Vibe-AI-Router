@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-field-seats-missing",
+  "description": "A seat-counted pro line needs seats.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjcsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsIm1ham9yIjoxLCJmcmVlX21ham9yc191bnRpbCI6IjIwMjgtMTItMTUifV19.brSbjIFGN9bZnrVzdPNBbeaDRGMbgPyeY2G04ost22hALzsCdHlnn0g_GXRQ00B8NJb_A2_2XCkrf0LmNA8aCg"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

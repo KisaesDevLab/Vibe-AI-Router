@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-field-seq-too-large",
+  "description": "Integers above 2^53-1 are rejected.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi03UTJNLUs0VEQiLCJzZXEiOjkwMDcxOTkyNTQ3NDA5OTIsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6Im15Ym9va3MiLCJsZXZlbCI6InBybyIsInNlYXRzIjo0LCJtYWpvciI6MSwiZnJlZV9tYWpvcnNfdW50aWwiOiIyMDI4LTEyLTE1In1dfQ.Z4_Drp8944A54s3sd1boOxaWhXTdfvKMLFsHVZP01vRTJHi6p7AtTJrPj1XnT4AgsEoYAVXs9r3oz_Y1MKPfAQ"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_field"
+  }
+}

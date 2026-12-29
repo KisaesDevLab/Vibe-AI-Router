@@ -1,0 +1,42 @@
+{
+  "name": "key-unknown-product-ignored",
+  "description": "A line with an unknown product is dropped without checking its other fields.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMF1.eyJraWQiOiJrdGVzdCIsImtleV9pZCI6IlZNRi1YUFJELTAwMDEiLCJzZXEiOjQsImZpcm0iOnsiaWQiOiJmaXJtXzAxSlRFU1RGSVJNMDAwMDAwMDAwMDAwMDAwMCIsIm5hbWUiOiJFeGFtcGxlIENQQSBMTEMifSwiaXNzdWVkIjoiMjAyNi0xMi0xNSIsImVudGl0bGVtZW50cyI6W3sicHJvZHVjdCI6ImZ1dHVyZWFwcCIsImxldmVsIjoicHJvIiwic2VhdHMiOiJsb3RzIiwiY29sb3VyIjpbMSwyXX0seyJwcm9kdWN0IjoibXlib29rcyIsImxldmVsIjoicHJvIiwic2VhdHMiOjQsIm1ham9yIjoxLCJmcmVlX21ham9yc191bnRpbCI6IjIwMjgtMTItMTUifV19.P549nGySkMkaKYkY2jtiJzt7mwIvGlqpbUatrR26PCSYSreDAqGd7eKDddjNOGUG45vqCkojutGv8YpgxO8zAQ",
+    "product": "mybooks"
+  },
+  "expected": {
+    "licensed_to": "Licensed to Example CPA LLC",
+    "line": {
+      "free_majors_until": "2028-12-15",
+      "level": "pro",
+      "major": 1,
+      "product": "mybooks",
+      "seats": 4
+    },
+    "ok": true,
+    "payload": {
+      "entitlements": [
+        {
+          "free_majors_until": "2028-12-15",
+          "level": "pro",
+          "major": 1,
+          "product": "mybooks",
+          "seats": 4
+        }
+      ],
+      "firm": {
+        "id": "firm_01JTESTFIRM0000000000000000",
+        "name": "Example CPA LLC"
+      },
+      "issued": "2026-12-15",
+      "key_id": "VMF-XPRD-0001",
+      "kid": "ktest",
+      "seq": 4
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "key-bad-prefix-list",
+  "description": "A revocation list is not a key.",
+  "kind": "key",
+  "trusted_keys": {
+    "ktest": "TidtxsyXHGUirkj2GwCDsk48ynTZgjuPkmmcDCIvN9c"
+  },
+  "input": {
+    "key": "VMFR1.eyJraWQiOiJrdGVzdCIsImlzc3VlZCI6IjIwMjYtMTItMjAiLCJzZXEiOjEsImtleV9pZHMiOltdfQ.egk3RYGgYDYiq_E23UfWV_9IOLZrJsUzeqwkARt5QIsENb2by5vRfi-C9i4-F7h7da22-UwhuQxhg6hnQV7-Ag"
+  },
+  "expected": {
+    "ok": false,
+    "reason": "bad_prefix"
+  }
+}
